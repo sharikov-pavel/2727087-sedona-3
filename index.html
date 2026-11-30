@@ -5,7 +5,7 @@
     <title>HTML Academy: Седона</title>
   </head>
   <body>
-    <header class="page-header">
+    <header data-test="header" class="page-header">
       <a href="index.html">
         <img src="images/logo.svg"
              width="140"
@@ -57,24 +57,28 @@
       </nav>
     </header>
 
-    <main class="main-container">
-      <h1 class="visually-hidden">Седона</h1>
-      <img class="welkome-background"
-           width="1200"
-           height="485"
-           src="images/background/welkome-background.jpg"
-           alt="Welkome-background">
-      <img class="welkome-text"
-           width="458"
-           height="352"
-           src="images/background/welcome-text.svg"
-           alt="Welkome-text">
-      <img class="welkome-divider"
-           width="1200"
-           height="57"
-           src="images/background/welkome-divider.svg"
-           alt="Welkome-divider">
-      <section class="advantages">
+    <main data-test="main"
+          class="main-container">
+      <section data-test="hero" class="hero-container">
+        <h1 class="visually-hidden">Седона</h1>
+        <img class="welkome-background"
+             width="1200"
+             height="485"
+             src="images/background/welkome-background.jpg"
+             alt="Welkome-background">
+        <img class="welkome-text"
+             width="458"
+             height="352"
+             src="images/background/welcome-text.svg"
+             alt="Welkome-text">
+        <img class="welkome-divider"
+             width="1200"
+             height="57"
+             src="images/background/welkome-divider.svg"
+             alt="Welkome-divider">
+      </section>
+      
+      <section data-test="advantages" class="advantages">
         <h2 class="visually-hidden">
           Седона — небольшой городок в Аризоне, заслуживающий большего!
         </h2>
@@ -173,7 +177,7 @@
           </li>
         </ul>
       </section>
-      <section class="booking-container">
+      <section data-test="search" class="booking-container">
         <h2 class="booking-title visually-hidden">
           Заинтересовались?
         </h2>
@@ -184,7 +188,7 @@
           ПОИСК ГОСТИНИЦЫ В СЕДОНЕ
         </button>
       </section>
-      <section class="subscribe-container">
+      <section data-test="subscribe" class="subscribe-container">
         <img width="1200"
              height="415"
              src="images/background/subscribe-background.jpg"
@@ -202,7 +206,7 @@
       </section>
     </main>
 
-    <footer class="page-footer">
+    <footer data-test="footer" class="page-footer">
       <ul class="social-list">
         <li class="social-item">
           <a class="btn-social" href="https://vk.ru/htmlacademy">

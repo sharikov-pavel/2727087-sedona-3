@@ -5,7 +5,7 @@
     <title>HTML Academy: Седона</title>
   </head>
   <body>
-    <header class="page-header">
+    <header data-test="header" class="page-header">
       <a href="index.html">
         <img src="images/logo.svg"
              width="140"
@@ -57,7 +57,7 @@
       </nav>
     </header>
 
-    <main class="catalog-container">
+    <main data-test="main" class="catalog-container">
       <section class="search-container">
         <header class="catalog-header">
           <h1 class="catalog-header-title">Гостиницы Седоны</h1>
@@ -84,7 +84,7 @@
           </ul>
         </header>
 
-        <form class="catalog-filters" action="https://echo.htmlacademy.ru/" method="post">
+        <form data-test="filter" class="catalog-filters" action="https://echo.htmlacademy.ru/" method="post">
           <img width="1200"
                height="415"
                src="images/background/filters-background.jpg"
@@ -153,7 +153,7 @@
         </form>
       </section>
 
-      <section class="search-result">
+      <section data-test="catalog" class="search-result">
         <div class="sort-select-container">
           <h2 class="total-count">Найдено гостиниц: 32</h2>
           <select class="sort-select" aria-label="Сортировка">
@@ -341,7 +341,7 @@
         </ul>
       </section>
 
-      <section class="subscribe-container">
+      <section data-test="subscribe" class="subscribe-container">
         <h2 class="subscribe-title visually-hidden">
           Подпишитесь на рассылку
         </h2>
@@ -355,7 +355,7 @@
       </section>
     </main>
 
-    <footer class="page-footer">
+    <footer data-test="footer" class="page-footer">
       <ul class="social-list">
         <li class="social-item">
           <a class="btn-social" href="https://vk.ru/htmlacademy">
