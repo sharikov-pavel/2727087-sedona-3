@@ -24,7 +24,14 @@
   --color-button-bg-detail: #756157;
 }
 
+html {
+  height: 100%;
+}
+
 body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
   font-family: "PT Sans", sans-serif;
   font-size: 18px;
   line-height: 24px;
@@ -88,6 +95,7 @@ body {
 .main-container {
   display: flex;
   flex-direction: column;
+  flex-grow: 1;
 }
 
 .hero-container {
@@ -612,6 +620,7 @@ body {
 .catalog {
   display: flex;
   flex-direction: column;
+  flex-grow: 1;
   padding: 0;
 }
 
@@ -675,10 +684,6 @@ body {
   justify-content: center;
 }
 
-.divider {
-  border-bottom: 1px solid #E5E5E5;
-}
-
 .paginalion-container {
   display: flex;
   justify-content: start;
@@ -719,8 +724,12 @@ body {
 }
 
 .hotels-list {
-  display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin: 0;
+  padding: 0;
   gap: 18px;
 }
 
