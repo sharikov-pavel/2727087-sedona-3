@@ -127,8 +127,7 @@ body {
   color: var(--color-text-black);
 }
 
-.advantages__list,
-.booking-container {
+.advantages__list {
   display: grid;
   grid-template-columns: 1fr;
   list-style: none;
