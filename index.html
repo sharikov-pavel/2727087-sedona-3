@@ -5,228 +5,245 @@
   <title>HTML Academy: Седона</title>
   <link rel="stylesheet" href="styles/styles.css">
 </head>
-  <body>
-    <header data-test="header" class="header">
-      <a href="index.html">
-        <img src="images/logo.svg"
-             width="140"
-             height="70"
-             alt="Логотип сайта" />
-      </a>
-      <nav class="navigation">
-        <ul class="navigation-list">
-          <li class="navigation-item">
-            <a class="navigation-link navigation-link--current" href="index.html">Главная</a>
-          </li>
-          <li class="navigation-item">
-            <a class="navigation-link" href="about.html">О седоне</a>
-          </li>
-          <li class="navigation-item">
-            <a class="navigation-link" href="catalog.html">Гостиницы</a>
-          </li>
-        </ul>
-        <ul class="navigation-list navigation-user">
-          <li class="navigation-item">
-            <a class="navigation-link" href="#">
-              <img class="primitive-icon"
+<body>
+  <header data-test="header" class="header">
+    <a href="index.html">
+      <img src="images/logo.svg"
+           width="140"
+           height="70"
+           alt="Логотип сайта" />
+    </a>
+    <nav class="navigation">
+      <ul class="navigation__list">
+        <li class="navigation__item">
+          <a class="navigation__link" href="index.html">Главная</a>
+        </li>
+        <li class="navigation__item">
+          <a class="navigation__link" href="#">О Седоне</a>
+        </li>
+        <li class="navigation__item">
+          <a class="navigation__link navigation__link--current" href="catalog.html">Гостиницы</a>
+        </li>
+      </ul>
+      <div class="navigation__user">
+        <ul class="navigation__user-list">
+          <li class="navigation__user-item">
+            <a class="navigation__link" href="#">
+              <img class="navigation__user-icon"
                    width="18"
                    height="18"
                    src="images/icons/search.svg"
-                   alt="Search">
+                   alt="Иконка поиска">
             </a>
           </li>
-          <li class="navigation-item">
-            <a class="navigation-link" href="#">
-              <img class="primitive-icon"
+          <li class="navigation__user-item">
+            <a class="navigation__link" href="#">
+              <span class="visually-hidden">Отелей в избранном: 12</span>
+              <span class="hotel-count">12</span>
+              <img class="navigation__user-icon"
                    width="18"
                    height="18"
                    src="images/icons/heart.svg"
-                   alt="Favourites">
-            </a>
-            <span class="hotel-count">
-              12
-            </span>
-          </li>
-          <li class="navigation-item">
-            <a class="navigation-link" href="#">
-              <span class="link-want-here">
-                Хочу сюда!
-              </span>
+                   alt="Иконка избранного">
             </a>
           </li>
         </ul>
-      </nav>
-    </header>
 
-    <main data-test="main"
-          class="main-container">
-      <section data-test="hero" class="hero-container">
-        <img class="welkome-text"
-             width="458"
-             height="352"
-             src="images/background/welcome-text.svg"
-             alt="Welcome-text">
-      </section>
+        <div class="button-link-want-here-container">
+          <a class="button-link-want-here" href="#">
+            Хочу сюда!
+          </a>
+        </div>
+      </div>
+    </nav>
+  </header>
 
-      <section data-test="advantages" class="welcome-container">
-        <h2 class="welcome__title">
-          Седона — небольшой городок в Аризоне, заслуживающий большего!
-        </h2>
-        <p class="welcome__descroption">
-          Рассмотрим причины, по которым Седона круче, чем Гранд-Каньон!
-        </p>
-      </section>
+  <main data-test="main" class="main-container">
+    <section data-test="hero" class="hero-container">
+      <h1 class="visually-hidden">О Седоне.</h1>
+      <img class="welcome-image"
+           width="458"
+           height="352"
+           src="images/background/welcome-text.svg"
+           alt="Welcome to the gorgeous Sedona, because the Grand Canyon sucks!">
+      <img class="hero-divider"
+           width="1200"
+           height="57"
+           src="images/background/welcome-divider.svg"
+           alt="Картинка резделитель">
+    </section>
 
-      <section class="advantages">
-        <h2 class="visually-hidden">Преимущества Седоны</h2>
+    <section data-test="advantages" class="welcome">
+      <h2 class="welcome__title">
+        Седона — небольшой городок в Аризоне, заслуживающий большего!
+      </h2>
+      <p class="welcome__description">
+        Рассмотрим причины, по которым Седона круче, чем Гранд-Каньон!
+      </p>
+    </section>
 
-        <ul class="advantages__list">
-          <li class="advantages__item advantages__item--accent advantages__item--half">
+    <section class="advantages">
+      <h2 class="visually-hidden">Преимущества Седоны.</h2>
+
+      <ul class="advantages__list">
+        <li class="advantages__item advantages__item--wide advantages__item--accent">
+          <div class="advantages__content">
             <h3 class="advantages__title">Настоящий городок</h3>
             <p class="advantages__description">Седона — не аттракцион для туристов, там течёт своя жизнь</p>
-          </li>
-          <li class="advantages__item advantages__item--image advantages__item--half">
-            <img class="advantages__img" src="images/cards/sedona-street.jpg" width="800" height="385" alt="Фото улицы Седоны">
-          </li>
+          </div>
+          <img class="advantages__image" src="images/cards/sedona-street.jpg" width="800" height="385" alt="Фото улицы Седоны">
+        </li>
 
-          <li class="advantages__item advantages__item--third">
+        <li class="advantages__item advantages__item--third">
+          <div class="advantages__content">
             <h3 class="advantages__title">Небольшая площадь</h3>
             <p class="advantages__description">Все достопримечательности находятся очень близко</p>
-          </li>
-          <li class="advantages__item advantages__item--third">
+          </div>
+        </li>
+
+        <li class="advantages__item advantages__item--third">
+          <div class="advantages__content">
             <h3 class="advantages__title">Красивая дорога</h3>
             <p class="advantages__description">Ехать в Седону из Лас-Вегаса совсем не скучно!</p>
-          </li>
-          <li class="advantages__item advantages__item--third">
+          </div>
+        </li>
+
+        <li class="advantages__item advantages__item--third">
+          <div class="advantages__content">
             <h3 class="advantages__title">Мало туристов</h3>
             <p class="advantages__description">Большинство едет в Гранд Каньон и толпится там</p>
-          </li>
+          </div>
+        </li>
 
-          <li class="advantages__item advantages__item--image advantages__item--half">
-            <img class="advantages__img" src="images/cards/sedona-canyon.jpg" width="800" height="385" alt="Фото каньона">
-          </li>
-          <li class="advantages__item advantages__item--accent advantages__item--half">
+        <li class="advantages__item advantages__item--wide advantages__item--accent">
+          <img class="advantages__image" src="images/cards/sedona-canyon.jpg" width="800" height="385" alt="Фото каньона">
+          <div class="advantages__content">
             <h3 class="advantages__title">Там есть мост дьявола</h3>
             <p class="advantages__description">Да, по нему можно пройти! Если вы осмелитесь, разумеется</p>
-          </li>
-        </ul>
-      </section>
-
-      <section class="advantages">
-        <h2 class="visually-hidden">
-          Приезжайте в Седону отдохнуть в комфорте и уюте!
-        </h2>
-        <p class="advantages-secondary-text">
-          Опытный персонал и качественное обслуживание!
-        </p>
-      </section>
-      <section class="services">
-        <ul class="services-list">
-          <li class="services-item">
-            <img class="icon-rooms"
-                 width="75"
-                 height="72"
-                 src="images/icons/hotel.svg"
-                 alt="Иконка жилья/дома">
-            <h3 class="services-title">Жильё</h3>
-            <p class="services-description">
-              Рекомендуем пожить в настоящем мотеле, всё как в кино!
-            </p>
-          </li>
-          <li class="services-item">
-            <img class="icon-foot"
-                 width="74"
-                 height="70"
-                 src="images/icons/food.svg"
-                 alt="Иконка еды/ресторанов">
-            <h3 class="services-title">Еда</h3>
-            <p class="services-description">
-              Всегда заказывайте топовый фирменный бургер, вы не разочаруетесь!
-            </p>
-          </li>
-          <li class="services-item">
-            <img class="icon-souvenirs"
-                 width="64"
-                 height="76"
-                 src="images/icons/souvenire.svg"
-                 alt="Иконка еды/ресторанов">
-            <h3 class="services-title">Сувениры</h3>
-            <p class="services-description">
-              Не только китайского, но и настоящего местного производства!
-            </p>
-          </li>
-        </ul>
-      </section>
-      <section data-test="search" class="search">
-        <div class="search__wrapper">
-          <div class="search__text-content">
-            <h2 class="search__title">
-              Заинтересовались?
-            </h2>
-            <p class="search__description">
-              Укажите предполагаемые даты поездки, и мы покажем вам лучшие предложения гостиниц в Седоне
-            </p>
           </div>
-          <button type="button" class="search__button">
-            ПОИСК ГОСТИНИЦЫ В СЕДОНЕ
-          </button>
-        </div>
-      </section>
-      <section data-test="subscribe" class="subscribe subscribe-general-page">
-        <div class="subscribe__wrapper">
-          <div class="subscribe__text-content">
-            <div class="subscribe__title subscribe-general-page__title">
-              Подпишитесь на рассылку
-            </div>
-            <p class="subscribe__description subscribe-general-page__description">
-              Только полезная информация и никакого спама, честное бойскаутское!
-            </p>
-          </div>
-          <form class="subscribe-form" action="https://echo.htmlacademy.ru/" method="post">
-            <input class="subscribe-input" placeholder="Ваш e-mail" type="email" name="subscription-email" id="subscription-email" required />
-            <button class="subscribe-button" type="submit">Подписаться</button>
-          </form>
-        </div>
-      </section>
-    </main>
+        </li>
+      </ul>
+    </section>
 
-    <footer data-test="footer" class="footer">
-      <div class="footer__wrapper">
-        <ul class="social-list">
-          <li class="social-item">
-            <a class="social__button" href="https://vk.ru/htmlacademy">
-              <img width="24"
-                   height="14"
-                   src="images/icons/vk-link.svg"
-                   alt="Ссылка VK">
-            </a>
-          </li>
-          <li class="social-item">
-            <a class="social__button" href="https://t.me/htmlacademy">
-              <img width="18"
-                   height="15"
-                   src="images/icons/tg-link.svg"
-                   alt="Ссылка Telegram">
-            </a>
-          </li>
-          <li class="social-item">
-            <a class="social__button" href="https://www.youtube.com/user/htmlacademyru">
-              <img width="22"
-                   height="17"
-                   src="images/icons/youtube-link.svg"
-                   alt="Ссылка Youtube">
-            </a>
-          </li>
-        </ul>
-        <a class="telephone-number" href="tel:+78128121212">
-          +7 (812) 812-12-12
-        </a>
-        <img class="logo-html-academy"
-             src="images/icons/html-academy.svg"
-             width="115"
-             height="33"
-             alt="Логотип HTML Academy">
+    <section class="welcome">
+      <h2 class="welcome__title">
+        Приезжайте в Седону отдохнуть в комфорте и уюте!
+      </h2>
+      <p class="welcome__description">
+        Опытный персонал и качественное обслуживание!
+      </p>
+    </section>
+
+    <section class="services">
+      <ul class="services__list">
+        <li class="services__item">
+          <img class="services__icon"
+               width="75"
+               height="72"
+               src="images/icons/hotel.svg"
+               alt="Иконка жилья/дома">
+          <h3 class="services__title">Жильё</h3>
+          <p class="services__description">
+            Рекомендуем пожить в настоящем мотеле, всё как в кино!
+          </p>
+        </li>
+        <li class="services__item">
+          <img class="services__icon"
+               width="74"
+               height="70"
+               src="images/icons/food.svg"
+               alt="Иконка еды/ресторанов">
+          <h3 class="services__title">Еда</h3>
+          <p class="services__description">
+            Всегда заказывайте топовый фирменный бургер, вы не разочаруетесь!
+          </p>
+        </li>
+        <li class="services__item">
+          <img class="services__icon"
+               width="64"
+               height="76"
+               src="images/icons/souvenire.svg"
+               alt="Иконка сувениров">
+          <h3 class="services__title">Сувениры</h3>
+          <p class="services__description">
+            Не только китайского, но и настоящего местного производства!
+          </p>
+        </li>
+      </ul>
+    </section>
+
+    <section data-test="search" class="search">
+      <div class="search__wrapper">
+        <div class="search__text-content">
+          <h2 class="search__title">
+            Заинтересовались?
+          </h2>
+          <p class="search__description">
+            Укажите предполагаемые даты поездки, и мы покажем вам лучшие предложения гостиниц в Седоне
+          </p>
+        </div>
+        <button type="button" class="search__button">
+          ПОИСК ГОСТИНИЦЫ В СЕДОНЕ
+        </button>
       </div>
-    </footer>
-  </body>
+    </section>
+
+    <section data-test="subscribe" class="subscribe subscribe--general-page">
+      <div class="subscribe__wrapper">
+        <div class="subscribe__text-content">
+          <h2 class="subscribe__title subscribe--general-page__title">
+            Подпишитесь на рассылку
+          </h2>
+          <p class="subscribe__description subscribe--general-page__description">
+            Только полезная информация и никакого спама, честное бойскаутское!
+          </p>
+        </div>
+        <form class="subscribe__form" action="https://echo.htmlacademy.ru/" method="post">
+          <label class="visually-hidden" for="subscription-email">Ваш e-mail</label>
+          <input class="subscribe__input" placeholder="Ваш e-mail" type="email" name="subscription-email" id="subscription-email" required />
+          <button class="subscribe__button" type="submit">Подписаться</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer data-test="footer" class="footer">
+    <div class="footer__wrapper">
+      <ul class="social__list">
+        <li class="social__item">
+          <a class="social__button" href="https://vk.ru/htmlacademy">
+            <img width="24"
+                 height="14"
+                 src="images/icons/vk-link.svg"
+                 alt="Ссылка VK">
+          </a>
+        </li>
+        <li class="social__item">
+          <a class="social__button" href="https://t.me/htmlacademy">
+            <img width="18"
+                 height="15"
+                 src="images/icons/tg-link.svg"
+                 alt="Ссылка Telegram">
+          </a>
+        </li>
+        <li class="social__item">
+          <a class="social__button" href="https://www.youtube.com/user/htmlacademyru">
+            <img width="22"
+                 height="17"
+                 src="images/icons/youtube-link.svg"
+                 alt="Ссылка Youtube">
+          </a>
+        </li>
+      </ul>
+      <a class="telephone-number" href="tel:+78128121212">
+        +7 (812) 812-12-12
+      </a>
+      <img class="logo-html-academy"
+           src="images/icons/html-academy.svg"
+           width="115"
+           height="33"
+           alt="Логотип HTML Academy">
+    </div>
+  </footer>
+</body>
 </html>

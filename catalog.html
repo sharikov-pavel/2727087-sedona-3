@@ -5,66 +5,67 @@
   <title>HTML Academy: Седона</title>
   <link rel="stylesheet" href="styles/styles.css">
 </head>
-  <body>
-    <header data-test="header" class="header">
-      <a href="index.html">
-        <img src="images/logo.svg"
-             width="140"
-             height="70"
-             alt="Логотип сайта" />
-      </a>
-      <nav class="navigation">
-        <ul class="navigation-list">
-          <li class="navigation-item">
-            <a class="navigation-link" href="index.html">Главная</a>
-          </li>
-          <li class="navigation-item">
-            <a class="navigation-link" href="#">О седоне</a>
-          </li>
-          <li class="navigation-item">
-            <a class="navigation-link navigation-link--current" href="catalog.html">Гостиницы</a>
-          </li>
-        </ul>
-        <ul class="navigation-list navigation-user">
-          <li class="navigation-item">
-            <a class="navigation-link" href="#">
-              <img class="primitive-icon"
+<body>
+  <header data-test="header" class="header">
+    <a href="index.html">
+      <img src="images/logo.svg"
+           width="140"
+           height="70"
+           alt="Логотип сайта" />
+    </a>
+    <nav class="navigation">
+      <ul class="navigation__list">
+        <li class="navigation__item">
+          <a class="navigation__link" href="index.html">Главная</a>
+        </li>
+        <li class="navigation__item">
+          <a class="navigation__link" href="#">О Седоне</a>
+        </li>
+        <li class="navigation__item">
+          <a class="navigation__link navigation__link--current" href="catalog.html">Гостиницы</a>
+        </li>
+      </ul>
+      <div class="navigation__user">
+        <ul class="navigation__user-list">
+          <li class="navigation__user-item">
+            <a class="navigation__link" href="#">
+              <img class="navigation__user-icon"
                    width="18"
                    height="18"
                    src="images/icons/search.svg"
-                   alt="Search">
+                   alt="Иконка поиска">
             </a>
           </li>
-          <li class="navigation-item">
-            <a class="navigation-link" href="#">
-              <img class="primitive-icon"
+          <li class="navigation__user-item">
+            <a class="navigation__link" href="#">
+              <span class="visually-hidden">"Отелей в избранном: 12"</span>
+              <span class="hotel-count">12</span>
+              <img class="navigation__user-icon"
                    width="18"
                    height="18"
                    src="images/icons/heart.svg"
-                   alt="Favourites">
-            </a>
-            <span class="hotel-count">
-              12
-            </span>
-          </li>
-          <li class="navigation-item">
-            <a class="navigation-link" href="#">
-              <span class="link-want-here">
-                Хочу сюда!
-              </span>
+                   alt="Иконка избранного">
             </a>
           </li>
         </ul>
-      </nav>
-    </header>
 
-    <main data-test="main" class="catalog">
-      <section class="filters__wrapper">
-        <header class="filters-header">
-          <h1 class="filters-header__title">Гостиницы Седоны</h1>
-          <ul class="breadcrumb-list">
+        <div class="button-link-want-here-container">
+          <a class="button-link-want-here" href="#">
+            Хочу сюда!
+          </a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main data-test="main" class="catalog">
+    <section class="filters__wrapper">
+      <header class="filters-header">
+        <h1 class="filters-header__title">Гостиницы Седоны</h1>
+        <nav class="breadcrumbs">
+          <ol class="breadcrumbs__list">
             <li>
-              <a href="index.html">
+              <a class="breadcrumbs__link" href="index.html">
                 <img width="12"
                      height="12"
                      src="images/icons/home.svg"
@@ -77,329 +78,338 @@
                    src="images/icons/arrow-right.svg"
                    alt="Стрелка к следующей странице">
             </li>
-            <li class="breadcrumb-item">
-              <a class="breadcrumb-link">Гостиницы</a>
+            <li class="breadcrumbs__item">
+              <span class="breadcrumbs__current">Гостиницы</span>
             </li>
-          </ul>
-        </header>
+          </ol>
+        </nav>
+      </header>
 
-        <form data-test="filter" class="catalog-filters" action="https://echo.htmlacademy.ru/" method="post">
-          <div class="catalog-filters__wrapper">
-            <span class="catalog-filters__title">Инфраструктура:</span>
-            <fieldset class="catalog-filters__fieldset">
-              <ul class="catalog-filter__list">
-                <li class="catalog-filters__item">
-                  <input class="catalog-filters__checkbox" type="checkbox" name="swimmong" checked>
-                  <label class="catalog-filters__label">Бассейн</label>
-                </li>
-                <li class="catalog-filters__item">
-                  <input class="catalog-filters__checkbox" type="checkbox" name="parking" checked>
-                  <label class="catalog-filters__label">Парковка</label>
-                </li>
-                <li class="catalog-filters__item">
-                  <input class="catalog-filters__checkbox" type="checkbox" name="wi-fi">
-                  <label class="catalog-filters__label">Wi-Fi</label>
-                </li>
-              </ul>
-            </fieldset>
-          </div>
-          <div class="catalog-filters__wrapper">
-            <span class="catalog-filters__title">Тип Жилья:</span>
-            <fieldset class="catalog-filters__fieldset">
-              <ul class="catalog-filter__list">
-                <li class="catalog-filters__item">
-                  <input class="catalog-filters__radio" type="radio" name="hotel-types" value="hotel" checked>
-                  <label class="catalog-filters__label">Гостиница</label>
-                </li>
-                <li class="catalog-filters__item">
-                  <input class="catalog-filters__radio" type="radio" name="hotel-types" value="motel">
-                  <label class="catalog-filters__label">Мотель</label>
-                </li>
-                <li class="catalog-filters__item">
-                  <input class="catalog-filters__radio" type="radio" name="hotel-types" value="apart">
-                  <label class="catalog-filters__label">Апартаменты</label>
-                </li>
-              </ul>
-            </fieldset>
-          </div>
-          <div class="price-range">
-            <div class="price-range__wrapper">
-              <span class="price-range__title">Стоимость, ₽:</span>
-              <div class="price-range__inputs">
-                <label class="price-range__input-wrapper">
-                  <input class="price-range__input-field"
-                         type="number"
-                         value="0"
-                         name="price-start"
-                         id="price-start">
-                  <span class="price-range__input-label">от</span>
-                </label>
-                <label class="price-range__input-wrapper">
-                  <input class="price-range__input-field"
-                         type="number"
-                         value="9000"
-                         name="price-end"
-                         id="price-end">
-                  <span class="price-range__input-label">до</span>
-                </label>
-              </div>
-            </div>
-            <div class="price-range__button-container">
-              <button class="price-range__button price-range__button--apply" type="submit">Пименить</button>
-              <button class="price-range__button price-range__button--reset" type="reset">Сбросить</button>
-            </div>
-          </div>
-        </form>
-      </section>
-
-      <section data-test="catalog" class="search-result">
-        <div class="catalog__sort-select-container">
-          <h2 class="catalog__sort-select--total-count-label">Найдено гостиниц: 32</h2>
-          <div class="catalog__sort-select--actions-container">
-            <select class="catalog__sort-select--sorting" aria-label="Сортировка">
-              <option value="cheap">По возрастанию цены</option>
-              <option value="rich">По убыванию цены</option>
-              <option value="big-room">По убыванию площади</option>
-            </select>
-            <div class="catalog__sort-select--view-type">
-              <a class="catalog__sort-select--view-type-item" href="catalog.html?view=tile">
-                <img src="images/icons/tile.svg"
-                     width="16"
-                     height="14"
-                     alt="Плиткой" />
-              </a>
-              <a class="catalog__sort-select--view-type-item" href="catalog.html?view=card">
-                <img src="images/icons/card.svg"
-                     width="16"
-                     height="14"
-                     alt="Карточки" />
-              </a>
-              <a class="catalog__sort-select--view-type-item" href="catalog.html?view=list">
-                <img src="images/icons/list.svg"
-                     width="16"
-                     height="14"
-                     alt="Списком" />
-              </a>
-            </div>
-          </div>   
+      <form data-test="filter" class="catalog-filters" action="https://echo.htmlacademy.ru/" method="post">
+        <div class="catalog-filters__wrapper">
+          <span class="catalog-filters__title">Инфраструктура:</span>
+          <fieldset class="catalog-filters__fieldset">
+            <ul class="catalog-filters__list">
+              <li class="catalog-filters__item">
+                <input class="catalog-filters__checkbox" type="checkbox" name="swimming" checked>
+                <label class="catalog-filters__label">Бассейн</label>
+              </li>
+              <li class="catalog-filters__item">
+                <input class="catalog-filters__checkbox" type="checkbox" name="parking" checked>
+                <label class="catalog-filters__label">Парковка</label>
+              </li>
+              <li class="catalog-filters__item">
+                <input class="catalog-filters__checkbox" type="checkbox" name="wi-fi">
+                <label class="catalog-filters__label">Wi-Fi</label>
+              </li>
+            </ul>
+          </fieldset>
         </div>
 
-        <div class="hotels">
-          <ul class="hotels-list">
-            <li class="hotel-list-item">
-              <img src="images/cards/hotel-1.jpg"
-                   class="hotel-list-item--image"
-                   width="300" height="212"
-                   alt="Amara Resort & Spa" />
-              <h3 class="hotel-list-item--name">Amara Resort & Spa</h3>
-              <div class="hotel-list-item--specification-container">
-                <p class="hotel-list-item--type">Гостиница</p>
-                <p class="hotel-list-item--start-price">От 4000 ₽</p>
-              </div>
-              <div class="hotel-list-item--actions">
-                <a class="hotel-list-item--button-detail" href="#">Подробнее</a>
-                <button class="hotel-list-item--button-fav" type="button">В избранное</button>
-              </div>
-              <div class="hotel-list-item--rating">
-                <div class="hotel-list-item--stars">
-                  <img src="images/icons/rating-star.svg"
-                       width="18"
-                       height="17"
-                       alt="Звезда" />
-                  <img src="images/icons/rating-star.svg"
-                       width="18"
-                       height="17"
-                       alt="Звезда" />
-                  <img src="images/icons/rating-star.svg"
-                       width="18"
-                       height="17"
-                       alt="Звезда" />
-                  <img src="images/icons/rating-star.svg"
-                       width="18"
-                       height="17"
-                       alt="Звезда" />
-                </div>
-                <span class="hotel-list-item--rating-label">Рейтинг: 8,5</span>
-              </div>
-            </li>
-            <li class="hotel-list-item">
-              <img src="images/cards/hotel-2.jpg"
-                   class="hotel-list-item--image"
-                   width="300" height="212"
-                   alt="Villas at Poco Diablo" />
-              <h3 class="hotel-list-item--name">Villas at Poco Diablo</h3>
-              <div class="hotel-list-item--specification-container">
-                <p class="hotel-list-item--type">Гостиница</p>
-                <p class="hotel-list-item--start-price">От 5000 ₽</p>
-              </div>
-              <div class="hotel-list-item--actions">
-                <a class="hotel-list-item--button-detail" href="#">Подробнее</a>
-                <button class="hotel-list-item--button-fav hotel-list-item--button-current-fav" type="button">В избранное</button>
-              </div>
-              <div class="hotel-list-item--rating">
-                <div class="hotel-list-item--stars">
-                  <img src="images/icons/rating-star.svg"
-                       width="18"
-                       height="17"
-                       alt="Звезда" />
-                  <img src="images/icons/rating-star.svg"
-                       width="18"
-                       height="17"
-                       alt="Звезда" />
-                  <img src="images/icons/rating-star.svg"
-                       width="18"
-                       height="17"
-                       alt="Звезда" />
-                  <img src="images/icons/rating-star.svg"
-                       width="18"
-                       height="17"
-                       alt="Звезда" />
-                </div>
-                <span class="hotel-list-item--rating-label">Рейтинг: 9,2</span>
-              </div>
-            </li>
-            <li class="hotel-list-item">
-              <img src="images/cards/hotel-3.jpg"
-                   class="hotel-list-item--image"
-                   width="300" height="212"
-                   alt="Desert Quail Inn" />
-              <h3 class="hotel-list-item--name">Desert Quail Inn</h3>
-              <div class="hotel-list-item--specification-container">
-                <p class="hotel-list-item--type">Гостиница</p>
-                <p class="hotel-list-item--start-price">От 2500 ₽</p>
-              </div>
-              <div class="hotel-list-item--actions">
-                <a class="hotel-list-item--button-detail" href="#">Подробнее</a>
-                <button class="hotel-list-item--button-fav" type="button">В избранное</button>
-              </div>
-              <div class="hotel-list-item--rating">
-                <div class="hotel-list-item--stars">
-                  <img src="images/icons/rating-star.svg"
-                       width="18"
-                       height="17"
-                       alt="Звезда" />
-                  <img src="images/icons/rating-star.svg"
-                       width="18"
-                       height="17"
-                       alt="Звезда" />
-                  <img src="images/icons/rating-star.svg"
-                       width="18"
-                       height="17"
-                       alt="Звезда" />
-                </div>
-                <span class="hotel-list-item--rating-label">Рейтинг: 6,9</span>
-              </div>
-            </li>
-            <li class="hotel-list-item">
-              <img src="images/cards/hotel-4.jpg"
-                   class="hotel-list-item--image"
-                   width="300" height="212"
-                   alt="GreenTree Inn" />
-              <h3 class="hotel-list-item--name">GreenTree Inn</h3>
-              <div class="hotel-list-item--specification-container">
-                <p class="hotel-list-item--type">Гостиница</p>
-                <p class="hotel-list-item--start-price">От 1500 ₽</p>
-              </div>
-              <div class="hotel-list-item--actions">
-                <a class="hotel-list-item--button-detail" href="#">Подробнее</a>
-                <button class="hotel-list-item--button-fav" type="button">В избранное</button>
-              </div>
-              <div class="hotel-list-item--rating">
-                <div class="hotel-list-item--stars">
-                  <img src="images/icons/rating-star.svg"
-                       width="18"
-                       height="17"
-                       alt="Звезда" />
-                  <img src="images/icons/rating-star.svg"
-                       width="18"
-                       height="17"
-                       alt="Звезда" />
-                </div>
-                <span class="hotel-list-item--rating-label">Рейтинг: 5,0</span>
-              </div>
-            </li>
-          </ul>
+        <div class="catalog-filters__wrapper">
+          <span class="catalog-filters__title">Тип Жилья:</span>
+          <fieldset class="catalog-filters__fieldset">
+            <ul class="catalog-filters__list">
+              <li class="catalog-filters__item">
+                <input class="catalog-filters__radio" type="radio" name="hotel-types" value="hotel" checked>
+                <label class="catalog-filters__label">Гостиница</label>
+              </li>
+              <li class="catalog-filters__item">
+                <input class="catalog-filters__radio" type="radio" name="hotel-types" value="motel">
+                <label class="catalog-filters__label">Мотель</label>
+              </li>
+              <li class="catalog-filters__item">
+                <input class="catalog-filters__radio" type="radio" name="hotel-types" value="apart">
+                <label class="catalog-filters__label">Апартаменты</label>
+              </li>
+            </ul>
+          </fieldset>
         </div>
 
-        <div class="paginalion-container">
-          <ul class="pagination-button-list">
-            <li class="pagination-button-item">
-              <a class="pagination-button-link pagination-button-link--current" href="#">1</a>
-            </li>
-            <li class="pagination-button-item">
-              <a class="pagination-button-link" href="#">2</a>
-            </li>
-            <li class="pagination-button-item">
-              <a class="pagination-button-link" href="#">3</a>
-            </li>
-            <li class="pagination-button-item">
-              <a class="pagination-button-link" href="#">4</a>
-            </li>
-            <li class="pagination-button-item">
-              <a class="pagination-button-link pagination-button-link--dots" href="#">...</a>
-            </li>
-            <li class="pagination-button-item">
-              <a class="pagination-button-link" href="#">10</a>
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      <section data-test="subscribe" class="subscribe">
-        <div class="subscribe__wrapper">
-          <div class="subscribe__text-content">
-            <div class="subscribe__title subscribe-catalog-page__title">
-              Подпишитесь на рассылку
+        <div class="price-range">
+          <div class="price-range__wrapper">
+            <span class="price-range__title">Стоимость, ₽:</span>
+            <div class="price-range__inputs">
+              <label class="price-range__input-wrapper">
+                <input class="price-range__input-field"
+                       type="number"
+                       value="0"
+                       name="price-start"
+                       id="price-start">
+                <span class="price-range__input-label">от</span>
+              </label>
+              <label class="price-range__input-wrapper">
+                <input class="price-range__input-field"
+                       type="number"
+                       value="9000"
+                       name="price-end"
+                       id="price-end">
+                <span class="price-range__input-label">до</span>
+              </label>
             </div>
-            <p class="subscribe__description subscribe-catalog-page__description">
-              Только полезная информация и никакого спама, честное бойскаутское!
-            </p>
           </div>
-          <form class="subscribe-form" action="https://echo.htmlacademy.ru/" method="post">
-            <input class="subscribe-input" placeholder="Ваш e-mail" type="email" name="subscription-email" id="subscription-email" required />
-            <button class="subscribe-button" type="submit">Подписаться</button>
-          </form>
+          <div class="price-range__button-container">
+            <button class="price-range__button price-range__button--apply" type="submit">Применить</button>
+            <button class="price-range__button price-range__button--reset" type="reset">Сбросить</button>
+          </div>
         </div>
-      </section>
-    </main>
+      </form>
+    </section>
 
-    <footer data-test="footer" class="footer">
-      <div class="footer__wrapper">
-        <ul class="social-list">
-          <li class="social-item">
-            <a class="social__button" href="https://vk.ru/htmlacademy">
-              <img width="24"
+    <section data-test="catalog" class="search-result">
+      <div class="catalog__sort-container">
+        <h2 class="catalog__total-count-label">Найдено гостиниц: 32</h2>
+        <div class="catalog__sort-actions">
+          <span class="visually-hidden" for="sorting">Сортировка</span>
+          <select class="catalog__sort-select" id="sorting">
+            <option value="cheap">По возрастанию цены</option>
+            <option value="rich">По убыванию цены</option>
+            <option value="big-room">По убыванию площади</option>
+          </select>
+          <div class="catalog__view-type">
+            <a class="catalog__view-type-item catalog__view-type-item--current" href="catalog.html?view=tile">
+              <img src="images/icons/tile.svg"
+                   width="16"
                    height="14"
-                   src="images/icons/vk-link.svg"
-                   alt="Ссылка VK">
+                   alt="Плиткой" />
             </a>
+            <a class="catalog__view-type-item" href="catalog.html?view=card">
+              <img src="images/icons/card.svg"
+                   width="16"
+                   height="14"
+                   alt="Карточки" />
+            </a>
+            <a class="catalog__view-type-item" href="catalog.html?view=list">
+              <img src="images/icons/list.svg"
+                   width="16"
+                   height="14"
+                   alt="Списком" />
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hotels">
+        <span class="visually-hidden">Результат поиска отелей</span>
+        <ul class="hotels-list">
+          <li class="hotel-list-item">
+            <img src="images/cards/hotel-1.jpg"
+                 class="hotel-list-item__image"
+                 width="300" height="212"
+                 alt="Amara Resort & Spa" />
+            <h3 class="hotel-list-item__name">Amara Resort & Spa</h3>
+            <div class="hotel-list-item__specification-container">
+              <p class="hotel-list-item__type">Гостиница</p>
+              <p class="hotel-list-item__start-price">От 4000 ₽</p>
+            </div>
+            <div class="hotel-list-item__actions">
+              <a class="hotel-list-item__button-detail" href="#">Подробнее</a>
+              <button class="hotel-list-item__button-fav" type="button">В избранное</button>
+            </div>
+            <div class="hotel-list-item__rating">
+              <div class="hotel-list-item__stars">
+                <img src="images/icons/rating-star.svg"
+                     width="18"
+                     height="17"
+                     alt="Звезда" />
+                <img src="images/icons/rating-star.svg"
+                     width="18"
+                     height="17"
+                     alt="Звезда" />
+                <img src="images/icons/rating-star.svg"
+                     width="18"
+                     height="17"
+                     alt="Звезда" />
+                <img src="images/icons/rating-star.svg"
+                     width="18"
+                     height="17"
+                     alt="Звезда" />
+              </div>
+              <span class="hotel-list-item__rating-label">Рейтинг: 8,5</span>
+            </div>
           </li>
-          <li class="social-item">
-            <a class="social__button" href="https://t.me/htmlacademy">
-              <img width="18"
-                   height="15"
-                   src="images/icons/tg-link.svg"
-                   alt="Ссылка Telegram">
-            </a>
+
+          <li class="hotel-list-item">
+            <img src="images/cards/hotel-2.jpg"
+                 class="hotel-list-item__image"
+                 width="300" height="212"
+                 alt="Villas at Poco Diablo" />
+            <h3 class="hotel-list-item__name">Villas at Poco Diablo</h3>
+            <div class="hotel-list-item__specification-container">
+              <p class="hotel-list-item__type">Гостиница</p>
+              <p class="hotel-list-item__start-price">От 5000 ₽</p>
+            </div>
+            <div class="hotel-list-item__actions">
+              <a class="hotel-list-item__button-detail" href="#">Подробнее</a>
+              <button class="hotel-list-item__button-fav hotel-list-item__button-fav--current" type="button">В избранное</button>
+            </div>
+            <div class="hotel-list-item__rating">
+              <div class="hotel-list-item__stars">
+                <img src="images/icons/rating-star.svg"
+                     width="18"
+                     height="17"
+                     alt="Звезда" />
+                <img src="images/icons/rating-star.svg"
+                     width="18"
+                     height="17"
+                     alt="Звезда" />
+                <img src="images/icons/rating-star.svg"
+                     width="18"
+                     height="17"
+                     alt="Звезда" />
+                <img src="images/icons/rating-star.svg"
+                     width="18"
+                     height="17"
+                     alt="Звезда" />
+              </div>
+              <span class="hotel-list-item__rating-label">Рейтинг: 9,2</span>
+            </div>
           </li>
-          <li class="social-item">
-            <a class="social__button" href="https://www.youtube.com/user/htmlacademyru">
-              <img width="22"
-                   height="17"
-                   src="images/icons/youtube-link.svg"
-                   alt="Ссылка Youtube">
-            </a>
+
+          <li class="hotel-list-item">
+            <img src="images/cards/hotel-3.jpg"
+                 class="hotel-list-item__image"
+                 width="300" height="212"
+                 alt="Desert Quail Inn" />
+            <h3 class="hotel-list-item__name">Desert Quail Inn</h3>
+            <div class="hotel-list-item__specification-container">
+              <p class="hotel-list-item__type">Гостиница</p>
+              <p class="hotel-list-item__start-price">От 2500 ₽</p>
+            </div>
+            <div class="hotel-list-item__actions">
+              <a class="hotel-list-item__button-detail" href="#">Подробнее</a>
+              <button class="hotel-list-item__button-fav" type="button">В избранное</button>
+            </div>
+            <div class="hotel-list-item__rating">
+              <div class="hotel-list-item__stars">
+                <img src="images/icons/rating-star.svg"
+                     width="18"
+                     height="17"
+                     alt="Звезда" />
+                <img src="images/icons/rating-star.svg"
+                     width="18"
+                     height="17"
+                     alt="Звезда" />
+                <img src="images/icons/rating-star.svg"
+                     width="18"
+                     height="17"
+                     alt="Звезда" />
+              </div>
+              <span class="hotel-list-item__rating-label">Рейтинг: 6,9</span>
+            </div>
+          </li>
+
+          <li class="hotel-list-item">
+            <img src="images/cards/hotel-4.jpg"
+                 class="hotel-list-item__image"
+                 width="300" height="212"
+                 alt="GreenTree Inn" />
+            <h3 class="hotel-list-item__name">GreenTree Inn</h3>
+            <div class="hotel-list-item__specification-container">
+              <p class="hotel-list-item__type">Гостиница</p>
+              <p class="hotel-list-item__start-price">От 1500 ₽</p>
+            </div>
+            <div class="hotel-list-item__actions">
+              <a class="hotel-list-item__button-detail" href="#">Подробнее</a>
+              <button class="hotel-list-item__button-fav" type="button">В избранное</button>
+            </div>
+            <div class="hotel-list-item__rating">
+              <div class="hotel-list-item__stars">
+                <img src="images/icons/rating-star.svg"
+                     width="18"
+                     height="17"
+                     alt="Звезда" />
+                <img src="images/icons/rating-star.svg"
+                     width="18"
+                     height="17"
+                     alt="Звезда" />
+              </div>
+              <span class="hotel-list-item__rating-label">Рейтинг: 5,0</span>
+            </div>
           </li>
         </ul>
-        <a class="telephone-number" href="tel:+78128121212">
-          +7 (812) 812-12-12
-        </a>
-        <img class="logo-html-academy"
-             src="images/icons/html-academy.svg"
-             width="115"
-             height="33"
-             alt="Логотип HTML Academy">
       </div>
-    </footer>
-  </body>
+
+      <div class="pagination-container">
+        <ul class="pagination-button-list">
+          <li class="pagination-button-item">
+            <a class="pagination-button-link pagination-button-link--current" href="#">1</a>
+          </li>
+          <li class="pagination-button-item">
+            <a class="pagination-button-link" href="#">2</a>
+          </li>
+          <li class="pagination-button-item">
+            <a class="pagination-button-link" href="#">3</a>
+          </li>
+          <li class="pagination-button-item">
+            <a class="pagination-button-link" href="#">4</a>
+          </li>
+          <li class="pagination-button-item">
+            <a class="pagination-button-link pagination-button-link--dots" href="#">...</a>
+          </li>
+          <li class="pagination-button-item">
+            <a class="pagination-button-link" href="#">10</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section data-test="subscribe" class="subscribe subscribe--catalog-page">
+      <div class="subscribe__wrapper">
+        <div class="subscribe__text-content">
+          <h2 class="subscribe__title subscribe--catalog-page__title">
+            Подпишитесь на рассылку
+          </h2>
+          <p class="subscribe__description subscribe--catalog-page__description">
+            Только полезная информация и никакого спама, честное бойскаутское!
+          </p>
+        </div>
+        <form class="subscribe__form" action="https://echo.htmlacademy.ru/" method="post">
+          <label class="visually-hidden" for="subscription-email">Ваш e-mail</label>
+          <input class="subscribe__input" placeholder="Ваш e-mail" type="email" name="subscription-email" id="subscription-email" required />
+          <button class="subscribe__button" type="submit">Подписаться</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer data-test="footer" class="footer">
+    <div class="footer__wrapper">
+      <ul class="social__list">
+        <li class="social__item">
+          <a class="social__button" href="https://vk.ru/htmlacademy">
+            <img width="24"
+                 height="14"
+                 src="images/icons/vk-link.svg"
+                 alt="Ссылка VK">
+          </a>
+        </li>
+        <li class="social__item">
+          <a class="social__button" href="https://t.me/htmlacademy">
+            <img width="18"
+                 height="15"
+                 src="images/icons/tg-link.svg"
+                 alt="Ссылка Telegram">
+          </a>
+        </li>
+        <li class="social__item">
+          <a class="social__button" href="https://www.youtube.com/user/htmlacademyru">
+            <img width="22"
+                 height="17"
+                 src="images/icons/youtube-link.svg"
+                 alt="Ссылка Youtube">
+          </a>
+        </li>
+      </ul>
+      <a class="telephone-number" href="tel:+78128121212">
+        +7 (812) 812-12-12
+      </a>
+      <img class="logo-html-academy"
+           src="images/icons/html-academy.svg"
+           width="115"
+           height="33"
+           alt="Логотип HTML Academy">
+    </div>
+  </footer>
+</body>
 </html>
